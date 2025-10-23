@@ -1,0 +1,208 @@
+{
+  "mapStyles" : {
+    "_id" : "wm-mapStyles-wm.Variable-1738834999418",
+    "name" : "mapStyles",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#f2f4fb"
+      } ]
+    }, {
+      "elementType" : "labels.text.fill",
+      "stylers" : [ {
+        "color" : "#676a70"
+      } ]
+    }, {
+      "elementType" : "labels.text.stroke",
+      "stylers" : [ {
+        "color" : "#f5f5f5"
+      } ]
+    }, {
+      "featureType" : "road",
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#ffffff"
+      } ]
+    }, {
+      "featureType" : "road",
+      "elementType" : "labels.text.fill",
+      "stylers" : [ {
+        "color" : "#9e9e9e"
+      } ]
+    }, {
+      "featureType" : "poi",
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#eeeeee"
+      } ]
+    }, {
+      "featureType" : "poi",
+      "elementType" : "labels.text.fill",
+      "stylers" : [ {
+        "color" : "#757575"
+      } ]
+    }, {
+      "featureType" : "water",
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#c9e9f5"
+      } ]
+    }, {
+      "featureType" : "water",
+      "elementType" : "labels.text.fill",
+      "stylers" : [ {
+        "color" : "#b1b1b1"
+      } ]
+    }, {
+      "featureType" : "administrative",
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#d6d6d6"
+      } ]
+    }, {
+      "featureType" : "administrative.land_parcel",
+      "stylers" : [ {
+        "visibility" : "off"
+      } ]
+    }, {
+      "featureType" : "transit",
+      "elementType" : "geometry",
+      "stylers" : [ {
+        "color" : "#e6e6e6"
+      } ]
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "sampleData" : {
+    "_id" : "wm-sampleData-wm.Variable-1735196933696",
+    "name" : "sampleData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "device" : {
+        "phoneNumber" : "9123456789",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      },
+      "maxAge" : "1234"
+    }, {
+      "device" : {
+        "phoneNumber" : "9123456788",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      },
+      "maxAge" : "1234"
+    }, {
+      "device" : {
+        "phoneNumber" : "9123456787",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      },
+      "maxAge" : "1234"
+    }, {
+      "device" : {
+        "phoneNumber" : "9123456786",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      },
+      "maxAge" : "1234"
+    }, {
+      "device" : {
+        "phoneNumber" : "9123456785",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      },
+      "maxAge" : "1234"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "svIsMokedData" : {
+    "_id" : "wm-svgIsMokedData-wm.Variable-1744184848849",
+    "name" : "svIsMokedData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ {
+      "target" : "dataValue",
+      "value" : "bind:ismockatmbankdata"
+    } ],
+    "dataSet" : {
+      "dataValue" : true
+    },
+    "type" : "boolean",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "wsGetStatusAllDevices" : {
+    "_id" : "wm-wsGetStatusAllDevices-wm.ServiceVariable-1738832647675",
+    "name" : "wsGetStatusAllDevices",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "[\n  {\n    \"device\": {\n      \"phoneNumber\": \"9123456789\",\n      \"networkAccessIdentifier\": \"\",\n      \"ipv4Address\": {\n        \"publicAddress\": \"\",\n        \"privateAddress\": \"\",\n        \"publicPort\": \"\"\n      },\n      \"ipv6Address\": \"\"\n    },\n    \"maxAge\": \"1234\"\n  },\n  {\n    \"device\": {\n      \"phoneNumber\": \"9123456788\",\n      \"networkAccessIdentifier\": \"\",\n      \"ipv4Address\": {\n        \"publicAddress\": \"\",\n        \"privateAddress\": \"\",\n        \"publicPort\": \"\"\n      },\n      \"ipv6Address\": \"\"\n    },\n    \"maxAge\": \"1234\"\n  },\n  {\n    \"device\": {\n      \"phoneNumber\": \"9123456787\",\n      \"networkAccessIdentifier\": \"\",\n      \"ipv4Address\": {\n        \"publicAddress\": \"\",\n        \"privateAddress\": \"\",\n        \"publicPort\": \"\"\n      },\n      \"ipv6Address\": \"\"\n    },\n    \"maxAge\": \"1234\"\n  }\n]",
+      "type" : "deviceStatus.RootRequest"
+    } ],
+    "type" : "deviceStatus.RootResponse",
+    "service" : "deviceStatus",
+    "operation" : "invoke",
+    "operationId" : "deviceStatus_invoke",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "displayName" : "Device Location",
+  "group" : "",
+  "iconUrl" : "/resources/images/imagelists/prefab-icon.png",
+  "resources" : {
+    "styles" : [ "/pages/Main/Main.css" ],
+    "scripts" : [ "npm://react-native-maps@1.15.3" ]
+  },
+  "properties" : {
+    "devicelist" : {
+      "type" : "object",
+      "displayName" : "Device List",
+      "description" : "A list of devices to monitor their status.",
+      "bindable" : "in-bound",
+      "isList" : true,
+      "value" : "[   {     \"device\": {       \"phoneNumber\": \"1234567898\",       \"networkAccessIdentifier\": \"\",       \"ipv4Address\": {         \"publicAddress\": \"\",         \"privateAddress\": \"\",         \"publicPort\": \"\"       },       \"ipv6Address\": \"\"     },     \"maxAge\": \"1234\"   },   {     \"device\": {       \"phoneNumber\": \"1234567897\",       \"networkAccessIdentifier\": \"\",       \"ipv4Address\": {         \"publicAddress\": \"\",         \"privateAddress\": \"\",         \"publicPort\": \"\"       },       \"ipv6Address\": \"\"     },     \"maxAge\": \"1234\"   },   {     \"device\": {       \"phoneNumber\": \"1234567896\",       \"networkAccessIdentifier\": \"\",       \"ipv4Address\": {         \"publicAddress\": \"\",         \"privateAddress\": \"\",         \"publicPort\": \"\"       },       \"ipv6Address\": \"\"     },     \"maxAge\": \"1234\"   },   {     \"device\": {       \"phoneNumber\": \"1234567895\",       \"networkAccessIdentifier\": \"\",       \"ipv4Address\": {         \"publicAddress\": \"\",         \"privateAddress\": \"\",         \"publicPort\": \"\"       },       \"ipv6Address\": \"\"     },     \"maxAge\": \"1234\"   } ]",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "stylesformaps" : {
+      "type" : "object",
+      "displayName" : "Map Styles",
+      "description" : "styles for the maps",
+      "bindable" : "in-bound",
+      "isList" : true,
+      "value" : "[   {     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#f2f4fb\"       }     ]   },   {     \"elementType\": \"labels.text.fill\",     \"stylers\": [       {         \"color\": \"#676a70\"       }     ]   },   {     \"elementType\": \"labels.text.stroke\",     \"stylers\": [       {         \"color\": \"#f5f5f5\"       }     ]   },   {     \"featureType\": \"road\",     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#ffffff\"       }     ]   },   {     \"featureType\": \"road\",     \"elementType\": \"labels.text.fill\",     \"stylers\": [       {         \"color\": \"#9e9e9e\"       }     ]   },   {     \"featureType\": \"poi\",     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#eeeeee\"       }     ]   },   {     \"featureType\": \"poi\",     \"elementType\": \"labels.text.fill\",     \"stylers\": [       {         \"color\": \"#757575\"       }     ]   },   {     \"featureType\": \"water\",     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#c9e9f5\"       }     ]   },   {     \"featureType\": \"water\",     \"elementType\": \"labels.text.fill\",     \"stylers\": [       {         \"color\": \"#b1b1b1\"       }     ]   },   {     \"featureType\": \"administrative\",     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#d6d6d6\"       }     ]   },   {     \"featureType\": \"administrative.land_parcel\",     \"stylers\": [       {         \"visibility\": \"off\"       }     ]   },   {     \"featureType\": \"transit\",     \"elementType\": \"geometry\",     \"stylers\": [       {         \"color\": \"#e6e6e6\"       }     ]   } ]",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "successicon" : {
+      "type" : "string",
+      "displayName" : "Connected Icon",
+      "description" : "Device Connected Success Icon",
+      "bindable" : "in-bound",
+      "value" : "resources/images/imagelists/My_location_green.png",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "failureicon" : {
+      "type" : "string",
+      "displayName" : "Disconnected Icon",
+      "description" : "Device not connected icon",
+      "bindable" : "in-bound",
+      "value" : "resources/images/imagelists/My_location.png",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "width" : {
+      "type" : "string",
+      "displayName" : "Map Width",
+      "description" : "Width of the maps",
+      "bindable" : "in-bound",
+      "value" : "300px",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "height" : {
+      "type" : "string",
+      "displayName" : "Map Height",
+      "description" : "Height of the maps",
+      "bindable" : "in-bound",
+      "value" : "600px",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "userimage" : {
+      "type" : "string",
+      "displayName" : "User Image",
+      "description" : "User Image to be shown in the maps",
+      "bindable" : "in-bound",
+      "value" : "https://wm-ps-projects.s3.amazonaws.com/NAC/WavePay/Persons/person10.jpeg",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showuserlocation" : {
+      "type" : "boolean",
+      "displayName" : "Show User Location",
+      "description" : "Boolean to show user location",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "deviceinfo" : {
+      "type" : "boolean",
+      "displayName" : "Device Info",
+      "description" : "Boolean to show device information",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showdevicedistance" : {
+      "type" : "boolean",
+      "displayName" : "Show Device Distance",
+      "description" : "Boolean to show the distance of the device from current location",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "devicetype" : {
+      "type" : "string",
+      "displayName" : "Device Type",
+      "description" : "Type of the device ",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "ismockatmbankdata" : {
+      "type" : "boolean",
+      "displayName" : "isMockAtmBankData",
+      "description" : "isMockAtmBankData",
+      "bindable" : "in-bound",
+      "value" : false,
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "apirequire" : {
+      "type" : "boolean",
+      "displayName" : "Api Require",
+      "description" : "check if the mock the data has the lat and long or not",
+      "bindable" : "in-bound",
+      "value" : true,
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    }
+  },
+  "events" : {
+    "onShowdevicedetails" : {
+      "description" : "Callback action which will be triggered on destroy of the prefab.",
+      "eventData" : "",
+      "displayName" : "Onshowdevicedetails"
+    },
+    "onMapserror" : {
+      "description" : "Callback action which will be triggered on destroy of the prefab.",
+      "eventData" : "",
+      "displayName" : "Mapserror"
+    }
+  },
+  "methods" : {
+    "renderMaps" : {
+      "description" : "Render Maps",
+      "parameters" : [ ],
+      "returnType" : "void",
+      "example" : ""
+    },
+    "updateMarkers" : {
+      "description" : "updateMarkers ",
+      "parameters" : [ ],
+      "returnType" : "void",
+      "example" : ""
+    }
+  }
+}

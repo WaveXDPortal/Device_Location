@@ -1,0 +1,6 @@
+{
+  "id" : "deviceStatus",
+  "type" : "RestService",
+  "title" : "deviceStatus",
+  "mockEnabled" : false
+}
